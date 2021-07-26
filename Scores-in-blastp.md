@@ -1,9 +1,9 @@
 For every blast hit, blast reports raw-score (also known as alignment score), bit-score, e-value and identity, which are all calculated from the alignment and scoring matrix.
 
-### alignment score ###
+### Alignment score ###
 The raw alignment score ``S`` is the objective function of the dynamic programming-based local sequence alignment in blast. It is calculated as the sum of the substitution scores looked up from the scoring matrix (BLOSUM62 by default) and the gap penalty.
 
-### bit-score ###
+### Bit-score ###
 The bit-score ``S'`` is a linear transformation of alignment score. It normalized the alignment score by the following equation so that scores derived from different scoring matrix is comparable:
 
 ```
